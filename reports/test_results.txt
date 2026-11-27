@@ -1,0 +1,28 @@
+test_amount (test_reconciliation.ReconciliationTests.test_amount) ... ok
+test_clean (test_reconciliation.ReconciliationTests.test_clean) ... ok
+test_dch_charge_only (test_reconciliation.ReconciliationTests.test_dch_charge_only) ... ok
+test_dch_excess (test_reconciliation.ReconciliationTests.test_dch_excess) ... ok
+test_dch_gap (test_reconciliation.ReconciliationTests.test_dch_gap) ... ok
+test_dropped (test_reconciliation.ReconciliationTests.test_dropped) ... ok
+test_duplicate_dch (test_reconciliation.ReconciliationTests.test_duplicate_dch) ... ok
+test_duplicate_source (test_reconciliation.ReconciliationTests.test_duplicate_source) ... ok
+test_intercepted_duplicate (test_reconciliation.ReconciliationTests.test_intercepted_duplicate) ... ok
+test_mediated_volume (test_reconciliation.ReconciliationTests.test_mediated_volume) ... ok
+test_missing_dch (test_reconciliation.ReconciliationTests.test_missing_dch) ... ok
+test_missing_tariff (test_reconciliation.ReconciliationTests.test_missing_tariff) ... ok
+test_month_fixture (test_reconciliation.ReconciliationTests.test_month_fixture) ... ok
+test_overlapping_defects (test_reconciliation.ReconciliationTests.test_overlapping_defects) ... ok
+test_propagated_duplicate (test_reconciliation.ReconciliationTests.test_propagated_duplicate) ... ok
+test_rated_duplicate (test_reconciliation.ReconciliationTests.test_rated_duplicate) ... ok
+test_rated_volume (test_reconciliation.ReconciliationTests.test_rated_volume) ... ok
+test_small_payload (test_reconciliation.ReconciliationTests.test_small_payload) ... ok
+test_unrated (test_reconciliation.ReconciliationTests.test_unrated) ... ok
+test_wrong_partner (test_reconciliation.ReconciliationTests.test_wrong_partner) ... ok
+test_wrong_rate_high (test_reconciliation.ReconciliationTests.test_wrong_rate_high) ... ok
+test_wrong_rate_low (test_reconciliation.ReconciliationTests.test_wrong_rate_low) ... ok
+test_wrong_rated_partner (test_reconciliation.ReconciliationTests.test_wrong_rated_partner) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.516s
+
+OK

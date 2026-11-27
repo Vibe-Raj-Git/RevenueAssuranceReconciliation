@@ -1,0 +1,62 @@
+{
+  "PART01": {
+    "rate_per_mb": "0.02",
+    "currency": "USD"
+  },
+  "PART02": {
+    "rate_per_mb": "0.03",
+    "currency": "USD"
+  },
+  "PART03": {
+    "rate_per_mb": "0.04",
+    "currency": "USD"
+  },
+  "PART04": {
+    "rate_per_mb": "0.05",
+    "currency": "USD"
+  },
+  "PART05": {
+    "rate_per_mb": "0.06",
+    "currency": "USD"
+  },
+  "PART06": {
+    "rate_per_mb": "0.07",
+    "currency": "USD"
+  },
+  "PART07": {
+    "rate_per_mb": "0.08",
+    "currency": "USD"
+  },
+  "PART08": {
+    "rate_per_mb": "0.09",
+    "currency": "USD"
+  },
+  "PART09": {
+    "rate_per_mb": "0.1",
+    "currency": "USD"
+  },
+  "PART10": {
+    "rate_per_mb": "0.11",
+    "currency": "USD"
+  },
+  "PART11": {
+    "rate_per_mb": "0.12",
+    "currency": "USD"
+  },
+  "PART12": {
+    "rate_per_mb": "0.13",
+    "currency": "USD"
+  },
+  "PART13": {
+    "rate_per_mb": "0.14",
+    "currency": "USD"
+  },
+  "PART14": {
+    "rate_per_mb": "0.15",
+    "currency": "USD"
+  },
+  "PART15": {
+    "rate_per_mb": "0.16",
+    "currency": "USD"
+  }
+}
