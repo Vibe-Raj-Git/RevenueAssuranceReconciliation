@@ -1,0 +1,11 @@
+session_id,partner_id,day,stage,category,impact_usd,description
+AGG,PART10,2026-10-09,rating_to_dch,not_sent_to_dch,31.790000,"Rated count 22, DCH count 21; cause requires record-level evidence"
+S000058,PART13,2026-10-04,mediation_to_rating,unrated,27.440000,Mediated occurrence absent from rating
+S000028,PART13,2026-10-02,network_to_mediation,duplicate,-23.240000,Extra mediated occurrence
+S000028,PART13,2026-10-02,mediation_to_rating,duplicate,23.240000,Extra mediated occurrence not rated (intercepted exposure)
+S000043,PART13,2026-10-03,network_to_mediation,volume_mismatch,-18.340000,Mediated bytes differ from source
+S000010,PART10,2026-10-01,network_to_mediation,dropped,16.610000,Source session absent from mediation
+S000595,PART10,2026-10-09,mediation_to_rating,wrong_rate,-16.170000,Applied tariff differs from agreement
+S000025,PART10,2026-10-02,network_to_mediation,duplicate,-10.340000,Extra mediated occurrence
+S000037,PART07,2026-10-03,network_to_mediation,volume_mismatch,-10.240000,Mediated bytes differ from source
+S000004,PART04,2026-10-01,network_to_mediation,dropped,8.700000,Source session absent from mediation

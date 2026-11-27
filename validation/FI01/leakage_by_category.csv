@@ -1,0 +1,8 @@
+category,issue_count,unknown_count,positive_stage_delta_usd,negative_stage_delta_usd,net_stage_delta_usd
+dropped,20,0,47.811152,0,47.811152
+duplicate,22,0,28.526299,40.931172,-12.404873
+missing_dch_summary,1,1,0,0,0
+not_sent_to_dch,10,0,21.734921,0,21.734921
+unrated,10,0,35.702665,0,35.702665
+volume_mismatch,20,0,10.690513,33.925461,-23.234948
+wrong_rate,15,0,5.766953,20.263662,-14.496709

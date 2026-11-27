@@ -1,0 +1,18 @@
+{
+  "network_records": 10000,
+  "mediated_records": 9995,
+  "rated_records": 9978,
+  "dch_records_reported": 9968,
+  "partner_days": 465,
+  "missing_dch_summaries": 0,
+  "issue_count": 98,
+  "expected_network_usd": "27139.040085",
+  "rated_usd": "27109.492798",
+  "expected_for_reported_days_usd": "27139.040085",
+  "dch_reported_usd": "27083.927877",
+  "net_discrepancy_known_days_usd": "55.112208",
+  "net_undercharge_partner_days_usd": "121.706204",
+  "net_overcharge_partner_days_usd": "66.593996",
+  "rated_value_missing_summary_usd": "0",
+  "complete_month_net_discrepancy_usd": "55.112208"
+}

@@ -91,4 +91,51 @@ Before deployment, test with representative 33M-record daily partitions, large p
 
 ## Known boundaries
 
-Flat USD tariffs, complete session CDRs, one charge per occurrence, a common usage-day definition, no BCE/NRTRDE reconciliation in this TAP-specific exercise. Missing rated dates without source or mediated evidence are treated as input errors. No remote Git repository has been published; local Git history is included. The project intentionally uses standard-library Python to make financial precision and the execution path easy to explain in the panel.
+Flat USD tariffs, complete session CDRs, one charge per occurrence, a common usage-day definition, no BCE/NRTRDE reconciliation in this TAP-specific exercise. Missing rated dates without source or mediated evidence are treated as input errors. The project intentionally uses standard-library Python to make financial precision and the execution path easy to explain in the panel.
+
+## Validation and test evidence
+
+The solution was executed and independently validated using
+Python 3.11.9 on Windows.
+
+| Validation activity | Result |
+| --- | --- |
+| Automated unit and integration tests | 23/23 passed |
+| Independent financial validations | 6/6 passed |
+| Fresh fault injection scenarios | 5/5 passed |
+| Isolated dataset baseline comparison | Passed |
+| Post-injection baseline restoration | Passed |
+
+The independent financial validations recalculate expected
+charges directly from source records and agreed tariffs,
+without invoking the reconciliation engine.
+
+Five additional fault injection scenarios were executed
+against an isolated copy of the original dataset:
+
+- FI01: Missing DCH daily summary
+- FI02: Incorrect wholesale tariff
+- FI03: Duplicate rated record
+- FI04: Incorrect rated amount
+- FI05: Overlapping volume, tariff and amount defects
+
+All scenarios produced the expected classifications and
+signed financial impacts.
+
+In FI05, three overlapping defects produced incremental
+financial impacts of -16.17 USD, -32.34 USD and -5.00 USD.
+Their combined impact of -53.51 USD exactly matched the
+independent expected-versus-rated charge calculation.
+
+Detailed validation methodology, reproduction instructions
+and observed results are documented in
+[Validation Summary](validation/VALIDATION_SUMMARY.md).
+
+The original dataset and baseline reconciliation reports
+are preserved. Fault injection reports are stored separately
+under the validation directory.
+
+These results establish correctness for the tested synthetic
+scenarios. Production-scale performance, live TAP file
+processing and actual clearing-house integration have not
+been tested.

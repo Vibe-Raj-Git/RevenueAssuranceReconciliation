@@ -23,6 +23,6 @@ test_wrong_rate_low (test_reconciliation.ReconciliationTests.test_wrong_rate_low
 test_wrong_rated_partner (test_reconciliation.ReconciliationTests.test_wrong_rated_partner) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.516s
+Ran 23 tests in 0.392s
 
 OK
